@@ -1,0 +1,7 @@
+{
+  "name": "StoryVoice - Article to Speech",
+  "description": "A premium text-to-speech application that transforms your articles into beautiful, human-like narration using Gemini 2.5 TTS technology.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
